@@ -10,6 +10,9 @@ const Layout = ({ children }) => {
                 <Header />
                 <main className="flex-1 overflow-hidden relative flex flex-col">
                     {children}
+                    <div className="absolute bottom-2 right-4 text-xs font-bold text-slate-300 opacity-50 pointer-events-none select-none z-50">
+                        Made by Fyynn.jr
+                    </div>
                 </main>
             </div>
         </div>

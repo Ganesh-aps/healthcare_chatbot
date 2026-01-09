@@ -6,5 +6,5 @@ export default defineConfig({
   plugins: [
     react()
   ],
-  base: '/healthcare_chatbot/',
+  // base: '/healthcare_chatbot/',
 })
